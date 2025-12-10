@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart First Aid | Home</title>
+
+  <style>
+    
+    *{margin:0; padding:0; box-sizing:border-box; font-family:Arial;}
+
+    body{
+      background-image: url(Screenshot\ 2025-12-10\ 225228.png);
+      background-position: center;
+      background-repeat:no-repeat ;
+      background-attachment: fixed;
+      background-size:118%;
+
+      
+    }
+
+    /* NAVBAR */
+    nav{
+      background:#1b4b9c;
+      padding:15px 25px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      color:white;
+      box-shadow:0 3px 10px rgba(0,0,0,0.2);
+    }
+    nav h2{
+      font-size:22px;
+      letter-spacing:1px;
+    }
+    nav ul{
+      display:flex;
+      gap:22px;
+      list-style:none;
+    }
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    nav ul li a:hover{
+      color:#ffeb3b;
+    }
+
+    /* HERO SECTION */
+    .hero{
+      background:#0a2a52;
+      color:white;
+      padding:70px 20px;
+      text-align:center;
+    }
+    .hero h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+    .hero p{
+      font-size:18px;
+      opacity:0.9;
+      margin-bottom:20px;
+    }
+    .btn{
+      background:white;
+      color:#1b4b9c;
+      padding:12px 20px;
+      border-radius:6px;
+      font-weight:bold;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    .btn:hover{
+      background:#ffeb3b;
+      color:#1b1b1b;
+    }
+
+    /* MAIN CONTENT */
+    .section{
+      max-width:1100px;
+      margin:40px auto;
+      padding:0 20px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:chartreuse;
+      backdrop-filter:blur(10px);
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#1b4b9c;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#0a2a52;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:40px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>⚕ Smart First Aid</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="http://127.0.0.1:5500/chandrama1.html">Topics</a></li>
+      <li><a href="http://127.0.0.1:5500/chandrama2.html">Emergency</a></li>
+      <li><a href="http://127.0.0.1:5500/chandrama3.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <h1>Be Ready. Stay Safe.</h1>
+    <p>Professional First Aid guidance made simple and clear for everyone.</p>
+    <a class="btn" href="http://127.0.0.1:5500/chandrama4.html">Explore Topics →</a>
+  </div>
+
+  <!-- FEATURES SECTION -->
+  <div class="section">
+    <h2 style="margin-bottom:20px; color:#1b4b9c;">Common First Aid Topics</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Bleeding Control</h3>
+        <p>Apply firm pressure, keep the area clean, and seek help if bleeding continues.</p>
+      </div>
+
+      <div class="card">
+        <h3>Burn Management</h3>
+        <p>Cool the burned area under clean running water for at least 20 minutes.</p>
+      </div>
+
+      <div class="card">
+        <h3>Choking Emergency</h3>
+        <p>If the person cannot breathe, use back blows or abdominal thrusts if trained.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fainting</h3>
+        <p>Lay the person flat, raise legs, and ensure proper airflow.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Smart First Aid | Designed with HTML & CSS Only
+  </footer>
+
+</body>
+</html>

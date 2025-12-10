@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Topics | Smart First Aid</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+
+    body{
+      background: #f1f5f9;
+      padding: 20px;
+    }
+
+    .container{
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1{
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #0077cc;
+    }
+
+    p{
+      text-align: center;
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .topic-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card{
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      border-left: 5px solid #0077cc;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+      box-shadow: 0 0 14px rgba(0,0,0,0.18);
+    }
+
+    .card h2{
+      font-size: 20px;
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    .card p{
+      text-align: left;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .btn{
+      display: inline-block;
+      padding: 10px 18px;
+      background: #0077cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .btn:hover{
+      background: #005fa3;
+    }
+
+    .back-btn{
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #555;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    .back-btn:hover{
+      background: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Explore First Aid Topics</h1>
+    <p>Learn the essential first-aid techniques for different emergency situations.</p>
+
+    <div class="topic-grid">
+
+      <div class="card">
+        <h2>Burns</h2>
+        <p>Steps to treat minor and major burns safely and quickly.</p>
+        <a href="burns.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Bleeding</h2>
+        <p>How to control bleeding effectively in emergency situations.</p>
+        <a href="bleeding.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Fractures</h2>
+        <p>Identify and provide basic first aid for broken bones.</p>
+        <a href="fracture.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>CPR</h2>
+        <p>Essential CPR steps for adults, children, and infants.</p>
+        <a href="cpr.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Choking</h2>
+        <p>How to help someone who is choking using simple methods.</p>
+        <a href="choking.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Snake Bite</h2>
+        <p>Correct first-aid steps to handle snake bites safely.</p>
+        <a href="snakebite.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Fever</h2>
+        <p>Basic home care tips to manage fever and dehydration.</p>
+        <a href="fever.html" class="btn">Read More</a>
+      </div>
+
+      <div class="card">
+        <h2>Poisoning</h2>
+        <p>What to do immediately if someone consumes a harmful substance.</p>
+        <a href="poison.html" class="btn">Read More</a>
+      </div>
+
+    </div>
+
+    <a href="http://127.0.0.1:5500/chandrama.html" class="back-btn">⬅ Back to Home</a>
+
+  </div>
+
+</body>
+</html>
